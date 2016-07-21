@@ -9,7 +9,7 @@
 
 `vr::IVRRenderModels`インターフェースの含む機能一覧
 
- - [LoadRenderModel]()
+ - [LoadRenderModel](https://github.com/maretol/OpenVRTester/wiki/IVRRenderModels::LoadRenderModel)
  - FreeRenderModel
  - GetRenderModelName
  - GetRenderModelCount
